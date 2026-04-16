@@ -1,3 +1,6 @@
+<img width="1920" height="1020" alt="ss1" src="https://github.com/user-attachments/assets/07468400-f68a-41e5-bc1c-836a70ea661c" />
+<img width="1920" height="1020" alt="ss2" src="https://github.com/user-attachments/assets/c311242f-b57c-4b92-bc03-165a5831554f" />
+<img width="1920" height="1020" alt="ss1" src="https://github.com/user-attachments/assets/8f5939a5-8e29-443e-b3f4-4385c3d75382" />
 # 🎬 Netflix-Style Movie Recommendation System
 
 A machine learning-powered movie recommender built with Python and Streamlit — inspired by how Netflix suggests content you'll love.
